@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="Contact Joy Bappan about brand identity, graphic design, packaging, print, campaign and digital design projects.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="assets/css/style.css"><script defer src="assets/js/site.js"></script>
+  <title>Contact — Jay | Joy Bappan</title>
+</head>
+<body id="top" data-page="contact">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">CONTACT / START A PROJECT</p><h1 class="display-title">Have a good idea? <span style="color:var(--blue)">Let’s talk.</span></h1><p class="lead">Tell me a little about what you’re building, what you need and where you want to take it. I’ll take it from there.</p></div></section>
+    <section class="section-pad container section-pad-sm"><div class="contact-layout"><aside class="contact-aside"><p class="eyebrow">GET IN TOUCH</p><h2>Let’s turn your next idea into something clear and memorable.</h2><p>Whether you have a detailed brief or are still shaping the idea, a first conversation can help define the next step.</p>
+      <div class="contact-method"><span class="contact-method-icon">✉</span><div><strong>Email</strong><a id="contact-email-link" href="mailto:your-email@example.com">your-email@example.com</a><span style="display:block;margin-top:3px">Replace with your preferred email in site.js</span></div></div>
+      <div class="contact-method"><span class="contact-method-icon">↗</span><div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/creatorjoy" target="_blank" rel="noopener noreferrer">linkedin.com/in/creatorjoy</a></div></div>
+      <div class="contact-method"><span class="contact-method-icon">⌖</span><div><strong>Location</strong><span>Bangladesh · Available worldwide</span></div></div>
+    </aside>
+    <div class="contact-card"><form id="contact-form" novalidate>
+      <div class="form-grid">
+        <div class="form-field"><label for="name" data-i18n="form_name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2"></div>
+        <div class="form-field"><label for="email" data-i18n="form_email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <div class="form-field"><label for="project-type" data-i18n="form_type">Project type</label><select id="project-type" name="projectType" required><option value="" data-i18n="select_type">Choose a project type</option><option>Brand Identity</option><option>Logo Design</option><option>Corporate Branding</option><option>Print & Publication</option><option>Advertising & Campaign</option><option>Packaging & Label</option><option>Social Media</option><option>UI & Digital Design</option><option>Other / Not sure yet</option></select></div>
+        <div class="form-field"><label for="budget" data-i18n="form_budget">Estimated budget</label><select id="budget" name="budget"><option value="" data-i18n="select_budget">Choose a range</option><option>Under $250</option><option>$250–$500</option><option>$500–$1,000</option><option>$1,000–$2,500</option><option>$2,500+</option><option>To be discussed</option></select></div>
+        <div class="form-field full"><label for="message" data-i18n="form_message">Tell me about your project</label><textarea id="message" name="message" placeholder="A little about your goals, timeline and what you need…" required minlength="10"></textarea></div>
+      </div>
+      <div class="form-actions"><button class="button button-primary" type="submit"><span data-i18n="form_send">Send project enquiry</span> <span aria-hidden="true">↗</span></button><p class="form-note" data-i18n="form_note">This form opens your email app by default. Connect a form endpoint in assets/js/site.js for direct submission.</p></div>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form></div></div></section>
+  </main>
+  <div id="site-footer"></div><div id="mobile-tabs"></div>
+</body>
+</html>
